@@ -1,0 +1,17 @@
+{
+  "business_name": "Bloom Aesthetics Clinic",
+  "hours": "Monday to Saturday, 9 am to 7 pm",
+  "services": {
+    "Botox": "GBP 200",
+    "Fillers": "GBP 250",
+    "Consultations": "free"
+  },
+  "booking": "Customers can book via WhatsApp or the website.",
+  "cancellation_policy": "Customers must give 24 hours notice to cancel.",
+  "escalation_rules": [
+    "complaint",
+    "medical question",
+    "pricing negotiation",
+    "more than 2 unanswered questions"
+  ]
+}
